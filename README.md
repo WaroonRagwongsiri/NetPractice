@@ -1,5 +1,7 @@
 ***This project has been created as part of the 42 curriculum by waragwon***
 
+# Net Practice
+
 ## Description
 > Yap
 
@@ -7,6 +9,16 @@
 > Yap
 
 ## Resources
+- [Subnet Mask](https://youtu.be/s_Ntt6eTn94?si=8VhoBdO6PUyAo3gv)
+- [Default Gateway](https://youtu.be/pCcJFdYNamc?si=qHUJZ14FqTLYzAmh)
+- [ARP](https://youtu.be/cn8Zxh9bPio?si=M4-M3_UM5eSwrmCU)
+- [Mac Address](https://youtu.be/TIiQiw7fpsU?si=WP_apfWpHu3yu7jc)
+- [Public vs Private IP](https://youtu.be/po8ZFG0Xc4Q?si=jCRzPg9g2y4DlxNB)
+- [TCP/IP](https://youtu.be/PpsEaqJV_A0?si=b7Yz5hths1lYR3Ic)
+- [OSI](https://youtu.be/Ilk7UXzV_Qc?si=Cr0Uw7BZvQM4rrwn)
+- [Router vs Switch](https://youtu.be/1z0ULvg_pW8?si=EwQvKfyZELzy-0ET)
+
+## Topics
 Networking topics to learn for all 10 levels:
 1. IPv4 addresses — 4 octets, 0–255, dotted decimal, binary representation
 2. Subnet masks / CIDR — /8 /16 /24 /25 /26 /27 /28 /30, dotted vs slash notation, contiguous masks only
