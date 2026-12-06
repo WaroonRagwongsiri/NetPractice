@@ -3,12 +3,23 @@
 # Net Practice
 
 ## Description
-> Yap
+**NetPractice** is a 42 networking project introducing the basics of TCP/IP addressing, subnet masks, switches, routers, routing tables, and default gateways. The goal is to fix **10 simulated small-scale networks** (Levels 1–10) in a browser-based training interface so all target devices can communicate.
+
+What you should know:
+- Devices on the same link or switch must be in the same subnet with unique IPs (no network or broadcast addresses).
+- Router interfaces cannot overlap - each interface needs its own subnet.
+- Route network addresses must sit on a valid CIDR block boundary (`ip & mask`), and IPs must fit inside any locked prefix.
+- Traffic needs a route both ways (forward and return), while directly connected subnets don't need static routes.
+- The Internet node does not allow a default route (`0.0.0.0/0`) or private IPs (`10/8`, `172.16/12`, `192.168/16`).
 
 ## Instructions
-> Yap
+1. Download and extract the NetPractice archive from the intranet, then launch it with `./run.sh` (or run `python3 -m http.server 49242` and open `http://localhost:49242`).
+2. Enter your 42 login (`waragwon`) in the **Training** tab to load your personal levels (or use **Evaluation** for random levels).
+3. Edit the unshaded fields, click **Check again** to verify, and click **Get my config** to export each level before moving to the next.
+4. **Submission:** Place all **10 exported configuration files** (`level1.json`–`level10.json`, one per level) at the root of the Git repository.
 
 ## Resources
+
 - [Subnet Mask](https://youtu.be/s_Ntt6eTn94?si=8VhoBdO6PUyAo3gv)
 - [Default Gateway](https://youtu.be/pCcJFdYNamc?si=qHUJZ14FqTLYzAmh)
 - [ARP](https://youtu.be/cn8Zxh9bPio?si=M4-M3_UM5eSwrmCU)
@@ -18,24 +29,8 @@
 - [OSI](https://youtu.be/Ilk7UXzV_Qc?si=Cr0Uw7BZvQM4rrwn)
 - [Router vs Switch](https://youtu.be/1z0ULvg_pW8?si=EwQvKfyZELzy-0ET)
 - [Subnet 2](https://youtu.be/cYQOMifDlKI?si=1h25zm_vl_cCk0si) (Very Good Video)
-
-## Topics
-Networking topics to learn for all 10 levels:
-1. IPv4 addresses — 4 octets, 0–255, dotted decimal, binary representation
-2. Subnet masks / CIDR — /8 /16 /24 /25 /26 /27 /28 /30, dotted vs slash notation, contiguous masks only
-3. Network vs host vs broadcast addresses — ip & mask, first and last address of a block, why .0 and .255 (or the block's equivalent) are unusable
-4. Subnet membership test — (ip1 & mask) == (ip2 & mask)
-5. Private IP ranges — 10/8, 172.16/12, 192.168/16, and why they can't cross the Internet node
-6. Special addresses — loopback 127/8, 0.0.0.0, 8.8.8.8 as "the Internet", 255.255.255.255
-7. LAN vs WAN / host vs router vs switch vs Internet — what each device forwards and how
-8. Switch behavior — one broadcast domain, floods frames, all ports same subnet
-9. Router behavior — one subnet per interface, forwards between subnets, needs an IP on each side
-10. Default gateway — what it is, must be an IP in a directly connected subnet, must be the router's own interface IP
-11. Routing tables — destination network + gateway, longest/first match, order matters (first match wins)
-12. Static routes — how to route to a remote LAN via the next-hop router
-13. Default route — 0.0.0.0/0 / default, where it's valid and where it isn't (not on the Internet node)
-14. Packet path tracing — source → gateway → next router → destination, and the reverse path
-15. Bidirectional reachability — both directions must be configured and routed
-16. IP conflict / duplicate address detection — why two hosts can't share the destination IP
-17. Overlapping subnets on one router — why two interfaces must be in different subnets
-18. Broadcast domain boundaries — which devices split them / don't
+- [What is a Subnet? (Cloudflare)](https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/)
+- [What is Routing? (Cloudflare)](https://www.cloudflare.com/learning/network-layer/what-is-routing/)
+- [CIDR & Route Aggregation — RFC 4632](https://datatracker.ietf.org/doc/html/rfc4632)
+- [Private IPv4 Address Allocation — RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918)
+- [IPv4 Subnetting Practice (SubnetIPv4)](https://subnetipv4.com)
