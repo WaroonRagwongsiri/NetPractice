@@ -17,6 +17,7 @@
 - [TCP/IP](https://youtu.be/PpsEaqJV_A0?si=b7Yz5hths1lYR3Ic)
 - [OSI](https://youtu.be/Ilk7UXzV_Qc?si=Cr0Uw7BZvQM4rrwn)
 - [Router vs Switch](https://youtu.be/1z0ULvg_pW8?si=EwQvKfyZELzy-0ET)
+- [Subnet 2](https://youtu.be/cYQOMifDlKI?si=1h25zm_vl_cCk0si) (Very Good Video)
 
 ## Topics
 Networking topics to learn for all 10 levels:
